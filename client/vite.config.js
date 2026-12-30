@@ -40,7 +40,12 @@ const workRoutes = {
   // reference's tt.html/badminton.html/clinic.html.
   '/pingpong': '/src/pages/pingpong.html',
   '/aeryx': '/src/pages/aeryx.html',
-  '/clinic': '/src/pages/clinic.html'
+  '/clinic': '/src/pages/clinic.html',
+  '/mirra': '/src/pages/mirra.html',
+  '/veyra': '/src/pages/veyra.html',
+  '/avenra': '/src/pages/avenra.html',
+  '/stepgrain': '/src/pages/stepgrain.html',
+  '/kynt': '/src/pages/kynt.html',
 };
 const workRoutesPlugin = {
   name: 'work-clean-urls',
